@@ -1,6 +1,6 @@
 {
- "versionCode": 42,
- "versionName": "1.41",
+ "versionCode": 43,
+ "versionName": "1.42",
  "apk": "https://github.com/dario7rugby36-svg/coinsy-download/raw/main/Coinsy.apk",
- "note": "I soldi spostati tra i tuoi conti non vengono più contati né come spese né come entrate."
+ "note": "Nuovo in Analisi: il confronto con il mese prima, categoria per categoria."
 }
