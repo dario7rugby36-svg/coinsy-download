@@ -1,6 +1,6 @@
 {
- "versionCode": 43,
- "versionName": "1.42",
+ "versionCode": 44,
+ "versionName": "1.43",
  "apk": "https://github.com/dario7rugby36-svg/coinsy-download/raw/main/Coinsy.apk",
- "note": "Nuovo in Analisi: il confronto con il mese prima, categoria per categoria."
+ "note": "Le pre-autorizzazioni del carburante non vengono più registrate come spese."
 }
