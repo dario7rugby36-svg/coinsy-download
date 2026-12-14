@@ -1,6 +1,6 @@
 {
- "versionCode": 46,
- "versionName": "1.45",
+ "versionCode": 47,
+ "versionName": "1.46",
  "apk": "https://github.com/dario7rugby36-svg/coinsy-download/raw/main/Coinsy.apk",
- "note": "Legge gli estratti conto di molte più banche italiane (Intesa, UniCredit, BBVA, Poste, ING, Revolut, Satispay, PayPal e altre). Non conta operazioni annullate, righe di saldo e ricariche PayPal."
+ "note": "Legge anche il PDF Lista transazioni dell'app UniCredit."
 }
