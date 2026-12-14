@@ -1,6 +1,6 @@
 {
- "versionCode": 44,
- "versionName": "1.43",
+ "versionCode": 45,
+ "versionName": "1.44",
  "apk": "https://github.com/dario7rugby36-svg/coinsy-download/raw/main/Coinsy.apk",
- "note": "Le pre-autorizzazioni del carburante non vengono più registrate come spese."
+ "note": "Legge più estratti conto: BCC, PDF ruotati, file con solo uscite o solo entrate, carte di credito."
 }
